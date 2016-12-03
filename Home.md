@@ -14,7 +14,7 @@ The exact shape of stair-like nodes does not matter - as can be seen above - as 
 ![Inner and outer corner stairs](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_inner_outer_stair.jpg)   
 Corner stairs (inner and outer one) are also supported. This is very useful if you want to put carpets on stairs in order to turn them into benches.
 
-![Microblocks](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_microblocks.jpg)   
+![Microblocks](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_microblock.jpg)   
 Microblocks and half-slabs (sometimes called panels) get a tiny snow-coat. They're also excellent for benches if covered with wool.
 
 ![Fences with snow](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_fences.jpg)   
@@ -23,7 +23,7 @@ Fence nodes get a tiny extra cup of snow on their fence posts. Fence gates just 
 ![Roofs and slopes](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_roof_slopes.jpg)   
 Homedecor comes with 3d roof nodes - all three types of them are supported (minus the raillike flat one). Technic's CNC machine creates slopes and fitting inner and outer edges which are the same shape as those homedecor roofs - and which are also supported (sometimes people use them for smooth grass hills). The cottages roof nodes are treated like stairs.
 
-![Fallback](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_meshes.jpg)   
+![Fallback](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_meshes_etc.jpg)   
 If no particular shape can be determined, a fallback version is used. Snow gatheres at the bottom of the object. That soulution will in many cases be wrong - one would expect at least
 some snow on top of the object itshelf, depending on its shape - but it's better than no snow at all at that spot and is well suited for carpets. Just don't put anything on the tapble
 if your table is standing "on" a carpet..because that space is already occupied (by the carpet or snow).
