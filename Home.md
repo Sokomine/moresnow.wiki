@@ -2,7 +2,7 @@
 
 This is a mod for the game [Minetest](url=https://github.com/minetest). It allows to easily cover stairs, slabs and a wide variety of other nodes in snow or with fabric.
 
-![Suported nodes]()https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_overview.jpg   
+![Suported nodes](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_overview.jpg) 
 All these nodes can be covered in snow, autumn leaves and/or wool.
 
 ![Stairs and slabs](images/moresnow_stairs_front.jpg)   
