@@ -5,37 +5,37 @@ This is a mod for the game [Minetest](url=https://github.com/minetest). It allow
 ![Suported nodes](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_overview.jpg) 
 All these nodes can be covered in snow, autumn leaves and/or wool.
 
-![Stairs and slabs](images/moresnow_stairs_front.jpg)   
+![Stairs and slabs](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_stairs_front.jpg)   
 Stairs and slabs get covered in snow and can even still be walked on. Your stair will no longer stand out in a snow-covered landscape; it will fit in.
 
-![Stairs seen from behind](images/moresnow_stairs_behind.jpg)   
+![Stairs seen from behind](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_stairs_behind.jpg)   
 The exact shape of stair-like nodes does not matter - as can be seen above - as long as the surface is a stair.
 
-![Inner and outer corner stairs](images/moresnow_inner_outer_stair.jpg)   
+![Inner and outer corner stairs](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_inner_outer_stair.jpg)   
 Corner stairs (inner and outer one) are also supported. This is very useful if you want to put carpets on stairs in order to turn them into benches.
 
-![Microblocks](images/moresnow_microblocks.jpg)   
+![Microblocks](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_microblocks.jpg)   
 Microblocks and half-slabs (sometimes called panels) get a tiny snow-coat. They're also excellent for benches if covered with wool.
 
-![Fences with snow](images/moresnow_fences.jpg)   
+![Fences with snow](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_fences.jpg)   
 Fence nodes get a tiny extra cup of snow on their fence posts. Fence gates just get the snow at the bottom.
 
-![Roofs and slopes](images/moresnow_roof_slopes.jpg)   
+![Roofs and slopes](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_roof_slopes.jpg)   
 Homedecor comes with 3d roof nodes - all three types of them are supported (minus the raillike flat one). Technic's CNC machine creates slopes and fitting inner and outer edges which are the same shape as those homedecor roofs - and which are also supported (sometimes people use them for smooth grass hills). The cottages roof nodes are treated like stairs.
 
-![Fallback](images/moresnow_meshes.jpg)   
+![Fallback](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_meshes.jpg)   
 If no particular shape can be determined, a fallback version is used. Snow gatheres at the bottom of the object. That soulution will in many cases be wrong - one would expect at least
 some snow on top of the object itshelf, depending on its shape - but it's better than no snow at all at that spot and is well suited for carpets. Just don't put anything on the tapble
 if your table is standing "on" a carpet..because that space is already occupied (by the carpet or snow).
 
-![Leaves in autumn](images/moresnow_autumnleaves.jpg)   
+![Leaves in autumn](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_autumnleaves.jpg)   
 Before you get snow, your trees will drop their leaves and cover the world with some leaves. The autumn leaves work the same way as the snow covers. There's also a full autumn leaves
 node that can be used for decorative autumn trees.
 
-![Carpets](images/moresnow_carpets.jpg)   
+![Carpets](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_carpets.jpg)   
 Wool of all selected colors (configurable) can also adjust its shape to some of the nodes below. Some shapes are excluded (homedecor and technic) because you'd seldom need those forms with wool. Instead, the wool shapes are slightly adjusted in order to create nice covers/"cushions" for stairs. Never again need you sit on a hard stone stair!
 
-![Snow cannon](images/moresnow_snow_cannon.jpg)   
+![Snow cannon](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_snow_cannon.jpg)   
 All that's missing now is the snow? Well, then get started with a snow cannon! Craft it, place it, choose a program - and the snow will fall.
 
 If you have any suggestions, ideas or find a bug, please report them in [this thread](url=https://forum.minetest.net/viewtopic.php?t=9811) on the Minetest forum.
