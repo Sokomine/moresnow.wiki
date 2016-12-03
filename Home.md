@@ -49,7 +49,7 @@ More snowy winter leaves can also be created. As above, the snow acts as a katal
 The autumn leaves above are for usage as tree leaves. These fallen leaves here can be placed on stairs etc. just as the snow and carpets can be placed.
 A reverse craft exists.
 
-![Layers of wool](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_receipe_wool.jpg)
+![Layers of wool](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_receipe_carpets.jpg)
 All wool colors can be crafted into layers of wool which then can be used as carpets or to make stairs etc. more comftable to sit on. Reverse crafts
 (9 layers of wool of the same color -> wool block) exist.
 
