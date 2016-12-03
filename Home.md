@@ -38,6 +38,25 @@ Wool of all selected colors (configurable) can also adjust its shape to some of 
 ![Snow cannon](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_snow_cannon.jpg)   
 All that's missing now is the snow? Well, then get started with a snow cannon! Craft it, place it, choose a program - and the snow will fall.
 
+####Crafting
+![Autumn leaves](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_receipe_autumnleaves_tree.jpg)
+As there are usually no seasons in the game, you have to create your own autumn leaves. The torch acts as a katalysator and is returned.
+
+![Winter leaves](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_receipe_winterleaves_tree.jpg)
+More snowy winter leaves can also be created. As above, the snow acts as a katalysator and is returned,
+
+![Fallen leaves](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_receipe_autumnleaves.jpg)
+The autumn leaves above are for usage as tree leaves. These fallen leaves here can be placed on stairs etc. just as the snow and carpets can be placed.
+A reverse craft exists.
+
+![Layers of wool](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_receipe_wool.jpg)
+All wool colors can be crafted into layers of wool which then can be used as carpets or to make stairs etc. more comftable to sit on. Reverse crafts
+(9 layers of wool of the same color -> wool block) exist.
+
+![Snow cannon receipe](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_receipe_snow_cannon.jpg)
+The snow cannon is a complex machine and thus pretty expensive to craft.
+
+
 If you have any suggestions, ideas or find a bug, please report them in [this thread](url=https://forum.minetest.net/viewtopic.php?t=9811) on the Minetest forum.
 
 Author: Sokomine
