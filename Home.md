@@ -35,7 +35,7 @@ node that can be used for decorative autumn trees.
 ![Carpets](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_carpets.jpg)   
 Wool of all selected colors (configurable) can also adjust its shape to some of the nodes below. Some shapes are excluded (homedecor and technic) because you'd seldom need those forms with wool. Instead, the wool shapes are slightly adjusted in order to create nice covers/"cushions" for stairs. Never again need you sit on a hard stone stair!
 
-![Ideas for furniture](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_ideas_furniture.jpg)   
+![Ideas for furniture](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_ideas_furniture.jpg)
 The layers of wools/carpets can be used to build some furniture. The above screenshot shows some examples.
 
 ![Snow cannon](https://raw.githubusercontent.com/wiki/Sokomine/moresnow/images/moresnow_snow_cannon.jpg)   
